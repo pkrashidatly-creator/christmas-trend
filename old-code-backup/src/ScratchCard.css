@@ -1,0 +1,98 @@
+
+.scratch-page {
+  min-height: 100vh;
+  background: #6f101b;
+  color: #fffaf0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 18px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.scratch-content {
+  width: 100%;
+  max-width: 480px;
+}
+
+.scratch-eyebrow {
+  color: #e7c77d;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.scratch-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 8vw, 52px);
+  margin: 18px 0;
+}
+
+.scratch-description {
+  color: #f2dada;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.gift-card {
+  position: relative;
+  height: 260px;
+  border: 1px solid #d9b76b;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff8e9;
+  box-shadow: 0 15px 45px #30070c70;
+}
+
+.gift-card-inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #781923;
+}
+
+.gift-icon {
+  font-size: 45px;
+}
+
+.gift-card-inner p {
+  margin: 12px 0;
+}
+
+.gift-card-inner h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  margin: 8px;
+}
+
+.gift-stars {
+  color: #b68b3c;
+  letter-spacing: 8px;
+}
+
+.scratch-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+
+.scratch-hint,
+.scratch-secret {
+  margin-top: 25px;
+  color: #f2d99d;
+}
+
+.scratch-back {
+  margin-top: 25px;
+  padding: 12px 30px;
+  border: 1px solid #e7c77d;
+  border-radius: 30px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}

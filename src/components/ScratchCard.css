@@ -1,0 +1,300 @@
+
+.scratch-section {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  position: relative;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.scratch-card {
+  width: 100%;
+  padding: 35px 30px;
+  background: #ffffff;
+  border: 1px solid #f0d3d5;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(160, 48, 58, 0.09);
+  position: relative;
+  overflow: hidden;
+}
+
+.scratch-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: #c91f2b;
+}
+
+.scratch-decoration {
+  color: #c91f2b;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin: 12px 0;
+}
+
+.scratch-gift {
+  font-size: 30px;
+  margin: 5px 0 12px;
+}
+
+.scratch-label {
+  color: #c91f2b;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin: 12px 0;
+}
+
+.scratch-card h2 {
+  color: #292323;
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.scratch-description {
+  color: #897a7c;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 12px auto 20px;
+}
+
+.scratch-area {
+  width: 100%;
+  height: 190px;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  background: #f9e8e9;
+  border: 1px solid #edc4c7;
+  touch-action: none;
+  user-select: none;
+}
+
+.scratch-hidden {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  background: #f9e8e9;
+  color: #c91f2b;
+}
+
+.scratch-hidden span {
+  font-size: 30px;
+}
+
+.scratch-hidden strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 600;
+  color: #a51d27;
+}
+
+.scratch-hidden small {
+  color: #a77c80;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.scratch-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.participant-registration {
+  padding: 18px 0;
+}
+
+.participant-registration h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #292323;
+  margin: 8px 0 12px;
+}
+
+.participant-registration p {
+  color: #897a7c;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.participant-registration input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #edcfd1;
+  border-radius: 9px;
+  background: #fffafa;
+  color: #292323;
+  padding: 0 15px;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.participant-registration input:focus {
+  border-color: #c91f2b;
+}
+
+.participant-registration input::placeholder {
+  color: #b9a5a7;
+}
+
+.participant-registration button {
+  width: 100%;
+  height: 47px;
+  margin-top: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #c91f2b;
+  color: white;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.participant-registration button:hover {
+  background: #a51923;
+}
+
+.participant-registration button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.scratch-error {
+  color: #b32632;
+  background: #fff0f1;
+  border: 1px solid #f2cdd0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 18px 0 0;
+}
+
+.friend-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(50, 25, 27, 0.55);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: popupFade 0.25s ease;
+}
+
+.friend-popup {
+  width: 100%;
+  max-width: 380px;
+  background: #fffafa;
+  border: 1px solid #edcfd1;
+  border-radius: 18px;
+  padding: 42px 25px 35px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 20px 70px rgba(100, 30, 35, 0.15);
+  animation: popupRise 0.35s ease;
+}
+
+.popup-close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  color: #887c7e;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.popup-gift {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.friend-popup .scratch-label {
+  line-height: 1.6;
+}
+
+.friend-popup h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 600;
+  color: #c91f2b;
+  overflow-wrap: anywhere;
+  margin: 16px 0;
+}
+
+.friend-popup p:not(.scratch-label) {
+  color: #817477;
+  font-size: 12px;
+}
+
+.popup-heart {
+  color: #c91f2b;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+@keyframes popupFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popupRise {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .scratch-card {
+    padding: 28px 18px;
+    border-radius: 14px;
+  }
+
+  .scratch-card h2 {
+    font-size: 25px;
+  }
+
+  .scratch-area {
+    height: 165px;
+  }
+
+  .scratch-hidden strong {
+    font-size: 21px;
+  }
+
+  .friend-popup {
+    padding: 38px 18px 30px;
+  }
+
+  .friend-popup h2 {
+    font-size: 29px;
+  }
+}

@@ -1,0 +1,611 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* MAIN BACKGROUND */
+
+.christmas-home {
+  min-height: 100vh;
+  min-height: 100svh;
+  background: #f9e8e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 20px;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+}
+
+/* MAIN CARD */
+
+.christmas-frame {
+  width: 100%;
+  max-width: 1050px;
+  min-height: 600px;
+  background: #fffdfb;
+  border-radius: 24px;
+  padding: 0 65px;
+  position: relative;
+  overflow: visible;
+  z-index: 2;
+  box-shadow: 0 20px 70px rgba(120, 35, 45, 0.10);
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+
+.christmas-header {
+  min-height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f5e9e7;
+}
+
+.christmas-logo {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #57232b;
+}
+
+.christmas-logo span {
+  color: #ce263b;
+}
+
+.christmas-nav {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.christmas-nav a {
+  color: #6b5054;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.christmas-nav a.active {
+  color: #ca263b;
+}
+
+.christmas-nav span {
+  background: #c92338;
+  color: white;
+  padding: 12px 21px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* HERO */
+
+.christmas-hero {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 20px;
+  padding: 35px 0;
+}
+
+.christmas-content {
+  padding: 25px 0;
+  animation: slideUp 0.7s ease-out both;
+}
+
+.christmas-eyebrow {
+  color: #c92338;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.christmas-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(45px, 5vw, 67px);
+  color: #54212a;
+  line-height: 1.12;
+  margin-bottom: 25px;
+}
+
+.christmas-content h1 span {
+  color: #ce263b;
+  font-style: italic;
+}
+
+.christmas-description {
+  max-width: 390px;
+  color: #897478;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+/* GOOGLE LOGIN */
+
+.google-login-btn {
+  width: 100%;
+  max-width: 340px;
+  min-height: 56px;
+  border: none;
+  border-radius: 12px;
+  background: #c92338;
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(201, 35, 56, 0.16);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.google-login-btn:hover {
+  background: #a91d30;
+  transform: translateY(-3px);
+}
+
+.google-login-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  transform: none;
+}
+
+.google-login-btn img {
+  width: 21px;
+  height: 21px;
+  background: white;
+  border-radius: 50%;
+  padding: 3px;
+}
+
+.christmas-note {
+  color: #a58e91;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+/* MAIN CHRISTMAS ILLUSTRATION */
+
+.christmas-illustration {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: imageEntrance 0.8s ease-out both;
+}
+
+.christmas-illustration img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  max-height: 520px;
+  height: auto;
+  object-fit: contain;
+  animation: santaFloat 6s ease-in-out infinite;
+}
+
+/* FOOTER */
+
+.christmas-footer {
+  min-height: 65px;
+  border-top: 1px solid #f5e9e7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a78d90;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.christmas-footer span {
+  color: #cf263b;
+  margin: 0 5px;
+}
+
+/* SNOWFALL */
+
+.snowfall {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.snowfall span {
+  position: absolute;
+  top: -30px;
+  color: rgba(201, 35, 56, 0.22);
+  font-size: 15px;
+  animation: snowfall 12s linear infinite;
+}
+
+.snowfall span:nth-child(1) { left: 8%; animation-delay: 0s; }
+.snowfall span:nth-child(2) { left: 18%; animation-delay: 2s; }
+.snowfall span:nth-child(3) { left: 27%; animation-delay: 4s; }
+.snowfall span:nth-child(4) { left: 36%; animation-delay: 1s; }
+.snowfall span:nth-child(5) { left: 45%; animation-delay: 5s; }
+.snowfall span:nth-child(6) { left: 54%; animation-delay: 3s; }
+.snowfall span:nth-child(7) { left: 63%; animation-delay: 6s; }
+.snowfall span:nth-child(8) { left: 72%; animation-delay: 2.5s; }
+.snowfall span:nth-child(9) { left: 81%; animation-delay: 4.5s; }
+.snowfall span:nth-child(10) { left: 90%; animation-delay: 1.5s; }
+.snowfall span:nth-child(11) { left: 95%; animation-delay: 7s; }
+.snowfall span:nth-child(12) { left: 13%; animation-delay: 8s; }
+
+/* DECORATIONS */
+
+.home-decorations span {
+  position: absolute;
+  z-index: 5;
+  pointer-events: none;
+  font-size: 42px;
+}
+
+/* SANTA CAP - TOP RIGHT */
+
+.decoration-santa-top {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: clamp(48px, 7vw, 85px);
+  z-index: 20;
+  pointer-events: none;
+  transform-origin: center;
+  animation: santaCapFloat 4s ease-in-out infinite;
+}
+
+.decoration-santa-top img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* GIFT BOX - TOP LEFT */
+
+.decoration-gift {
+  position: absolute;
+  top: -18px;
+  left: -20px;
+  width: clamp(48px, 7.5vw, 90px);
+  z-index: 20;
+  pointer-events: none;
+  transform-origin: center;
+  animation: giftFloat 5s ease-in-out infinite;
+}
+
+.decoration-gift img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* SANTA CHARACTER - BOTTOM LEFT */
+
+.decoration-santa-bottom {
+  position: absolute;
+  bottom: 10px;
+  left: 15px;
+  width: clamp(45px, 12vw, 155px);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.decoration-santa-bottom img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* ANIMATIONS */
+
+@keyframes snowfall {
+  0% {
+    transform: translate3d(0, -30px, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate3d(0, 110vh, 0) rotate(180deg);
+    opacity: 0;
+  }
+}
+
+@keyframes santaFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes giftFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-3deg);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0) rotate(3deg);
+  }
+}
+
+@keyframes santaCapFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-6deg);
+  }
+  50% {
+    transform: translate3d(0, -4px, 0) rotate(4deg);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes imageEntrance {
+  from {
+    opacity: 0;
+    transform: translate3d(20px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* LOADING SCREEN */
+
+.loading-screen {
+  min-height: 100vh;
+  background: #c92338;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  color: white;
+}
+
+.loader {
+  width: 42px;
+  height: 42px;
+  border: 4px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .christmas-frame {
+    padding: 0 35px;
+  }
+
+  .christmas-hero {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .christmas-content h1 {
+    font-size: 46px;
+  }
+
+  .christmas-illustration img {
+    max-height: 420px;
+  }
+
+  .decoration-santa-top {
+    top: -15px;
+    right: -12px;
+  }
+
+  .decoration-gift {
+    top: -13px;
+    left: -12px;
+  }
+
+  .decoration-santa-bottom {
+    bottom: 12px;
+    left: 8px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .christmas-home {
+    padding: 12px;
+    min-height: 100svh;
+  }
+
+  .christmas-frame {
+    min-height: calc(100svh - 24px);
+    padding: 0 20px;
+    border-radius: 18px;
+    overflow: visible;
+  }
+
+  .christmas-header {
+    min-height: 75px;
+  }
+
+  .christmas-logo {
+    font-size: 15px;
+    letter-spacing: 1px;
+  }
+
+  .christmas-nav {
+    gap: 0;
+  }
+
+  .christmas-nav a {
+    display: none;
+  }
+
+  .christmas-nav span {
+    font-size: 8px;
+    padding: 9px 12px;
+  }
+
+  .christmas-hero {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 25px 0;
+  }
+
+  .christmas-content {
+    text-align: center;
+    padding: 20px 0 0;
+  }
+
+  .christmas-eyebrow {
+    font-size: 9px;
+    margin-bottom: 16px;
+  }
+
+  .christmas-content h1 {
+    font-size: clamp(39px, 10vw, 52px);
+    margin-bottom: 15px;
+  }
+
+  .christmas-description {
+    font-size: 13px;
+    margin: 0 auto 22px;
+  }
+
+  .google-login-btn {
+    max-width: 100%;
+  }
+
+  .christmas-note {
+    font-size: 11px;
+  }
+
+  .christmas-illustration img {
+    max-height: 310px;
+    width: 100%;
+  }
+
+  .christmas-footer {
+    min-height: 55px;
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .decoration-santa-top {
+    width: 56px;
+    top: 8px;
+    right: 7px;
+  }
+
+  .decoration-gift {
+    width: 52px;
+    top: -10px;
+    left: -8px;
+  }
+
+  .decoration-santa-bottom {
+    width: 48px;
+    bottom: 10px;
+    left: 5px;
+  }
+
+  .home-decorations span {
+    font-size: 28px;
+  }
+
+  .snowfall span {
+    font-size: 12px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .christmas-frame {
+    padding: 0 15px;
+  }
+
+  .christmas-content h1 {
+    font-size: 36px;
+  }
+
+  .decoration-santa-top {
+    width: 44px;
+    top: 8px;
+    right: 5px;
+  }
+
+  .decoration-gift {
+    width: 43px;
+    top: -7px;
+    left: -5px;
+  }
+
+  .decoration-santa-bottom {
+    width: 38px;
+    bottom: 8px;
+    left: 4px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
